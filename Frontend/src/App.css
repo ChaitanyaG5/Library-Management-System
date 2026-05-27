@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--sans);
+}
+
+.container {
+  max-width: 1100px;
+  margin: 48px auto;
+  padding: 0 20px;
+}
+
+.app-header {
+  text-align: center;
+  color: var(--text-h);
+  font-weight: 600;
+  margin-bottom: 18px;
+  font-size: 28px;
+}
+
+.form-card {
+  background: transparent;
+  border: 1px solid var(--border);
+  padding: 18px;
+  border-radius: 10px;
+  margin-bottom: 28px;
+}
+
+.input-field {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: transparent;
+  color: var(--text-h);
+}
+
+.input-field::placeholder {
+  color: var(--text);
+}
+
+.btn-accent {
+  background: var(--accent);
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text-h);
+  border: 1px solid var(--border);
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.table-minimal {
+  width: 100%;
+  border-collapse: collapse;
+  background: transparent;
+}
+
+.table-minimal th,
+.table-minimal td {
+  padding: 12px 10px;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+  color: var(--text-h);
+}
+
+.table-minimal thead th {
+  font-weight: 600;
+  color: var(--text-h);
+}
+
+.action-btn {
+  background: transparent;
+  border: none;
+  color: var(--accent);
+  padding: 6px 8px;
+  cursor: pointer;
+}
+
+.action-btn.danger {
+  color: #b91c1c;
+}
+
+/* Make forms and tables feel airy */
+.table-responsive {
+  overflow: auto;
+}
+
+@media (max-width: 768px) {
+  .app-header { font-size: 22px; }
+}
